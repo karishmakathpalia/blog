@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>My Blog</h1>
+    <nav>
+      <ul>
+        <li><a href="#post1">Post 1</a></li>
+        <li><a href="#post2">Post 2</a></li>
+        <li><a href="#post3">Post 3</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article id="post1" class="blog-post">
+      <h2>First Blog Post</h2>
+      <p class="date">Published on: July 30, 2025</p>
+      <img src="images/img1.jpg" alt="Post 1 Image" width="500"height="500" />
+      <p>I love myself deeply and unconditionally.😃</p>
+      <div class="comments">
+        <h3>Comments</h3>
+        <form onsubmit="addComment(event, 'comments1')">
+          <input type="text" placeholder="Your name" required />
+          <textarea placeholder="Your comment" required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+        <div id="comments1" class="comment-list"></div>
+      </div>
+    </article>
+
+    <article id="post2" class="blog-post">
+      <h2>Second Blog Post</h2>
+      <p class="date">Published on: July 25, 2025</p>
+      <img src="images/img2.jpg" alt="Post 2 Image"width="500"height="500" />
+      <p>I am unique, and that is my superpower.</p>
+      <div class="comments">
+        <h3>Comments</h3>
+        <form onsubmit="addComment(event, 'comments2')">
+          <input type="text" placeholder="Your name" required />
+          <textarea placeholder="Your comment" required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+        <div id="comments2" class="comment-list"></div>
+      </div>
+    </article>
+
+    <article id="post3" class="blog-post">
+      <h2>Third Blog Post</h2>
+      <p class="date">Published on: July 20, 2025</p>
+      <img src="images/img3.jpg" alt="Post 3 Image"width="500"height="500" />
+      <p>I am enough, just as I am.</p>
+      <div class="comments">
+        <h3>Comments</h3>
+        <form onsubmit="addComment(event, 'comments3')">
+          <input type="text" placeholder="Your name" required />
+          <textarea placeholder="Your comment" required></textarea>
+          <button type="submit">Post Comment</button>
+        </form>
+        <div id="comments3" class="comment-list"></div>
+      </div>
+    </article>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Blog. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
